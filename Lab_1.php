@@ -43,7 +43,7 @@
     </dl>
     <h2>Tables</h2>
     <p>Tables are used to display data or information in a structured way. Tables consist of rows and columns. each row is defined 
-       by a "<tr>" and each column is defined by a <th> element for table headers or a <td> element for table data. 
+       by a &lt;tr&gt; and each column is defined by a &lt;th&gt; element for table headers or a &lt;td&gt; element for table data. 
     </p>
     <table border="1">
         <tr>
